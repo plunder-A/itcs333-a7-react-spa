@@ -81,15 +81,14 @@ export default function App() {
       )}
 
       {!loading && !error && (
-        <>
-          {selectedItem ? (
-            <ItemDetail item={selectedItem} onBack={() => setSelectedItem(null)} />
-          ) : (
+        selectedItem ? (
+          <ItemDetail item={selectedItem} onBack={() => setSelectedItem(null)} />
+        ) : (
+          <>
             <ItemList items={items} onSelect={setSelectedItem} />
-          )}
-
-          <AddItemForm onAdd={handleAddItem} />
-        </>
+            <AddItemForm onAdd={handleAddItem} />
+          </>
+        )
       )}
     </main>
   );

@@ -33,9 +33,9 @@ export default function ItemDetail({ item, onBack }) {
       <p style={{ margin: '4px 0' }}>
         <strong>ID:</strong> {item.id}
       </p>
-      <p style={{ margin: '4px 0' }}>
-        <strong>Price:</strong> {formattedPrice}
+      <p style={{ margin: '4px 0' }}>Price: {formattedPrice}
       </p>
+      
     </section>
   );
 }
